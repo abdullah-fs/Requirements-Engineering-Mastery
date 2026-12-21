@@ -1,4 +1,4 @@
-# Day 16 – Requirements Engineering Tools and Software
+# Requirements Engineering Tools and Software
 
 ## 1. Introduction
 
